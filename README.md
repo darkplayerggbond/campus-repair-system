@@ -1,5 +1,4 @@
 # campus-repair-system
-# campus-repair-system
 校园报修系统
 
 ## 技术栈
