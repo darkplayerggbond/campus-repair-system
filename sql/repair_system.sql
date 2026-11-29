@@ -7,7 +7,7 @@
 CREATE DATABASE IF NOT EXISTS repair_system DEFAULT CHARACTER SET utf8mb4;
 USE repair_system;
 
--- CREATE TABLE sys_user (
+ CREATE TABLE sys_user (
   user_id     BIGINT       NOT NULL AUTO_INCREMENT COMMENT '用户ID，主键，自动编号',
   username    VARCHAR(50)  NOT NULL COMMENT '登录账号',
   password    VARCHAR(100) NOT NULL COMMENT '登录密码',
